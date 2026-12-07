@@ -11,6 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <link rel="icon" type="image/svg" href="img/aloe.svg">
     <script defer src="js/funciones.js"></script>
+    <script defer src="js/funciones_tabs.js"></script>
 </head>
 <body>
     <header>
@@ -49,27 +50,51 @@
             </div>
         </section>
         <section>
-            <div  class="descripcionDeProducto">
+            <nav class="descripcionDeProducto">
                 <ul>
-                    <li>Información del Producto |</li>
-                    <li>Nota del fabricante |</li>
-                    <li>Ingredientes |</li>
-                    <li>Consejos de uso</li>
+                    <li><button class="botonActivo">Información del Producto</button></li>
+                    <li><button>Nota del fabricante</button></li>
+                    <li><button>Ingredientes</button></li>
+                    <li><button>Consejos de uso</button></li>
                 </ul>
+            </nav>
+            <div class="contenidoTabs">
+                <article class="descripcionDeProductoDetalle visible">
+                    <h2>Información del Producto</h2>
+                    <p>Desodorante con una eficacia 24 horas en formato sólido, de fácil aplicación, suave y con un aroma aromático y un perfume fresco. Deja la piel suave y protegida frente a los malos olores. Sin sales de aluminio y sin alcohol. No mancha ni deja residuos en la ropa. Respeta las funciones naturales de la piel.</p>
+                    <ul>
+                        <li>Desodorante sólido eficaz durante 24 horas.</li>
+                        <li>Su formato stick permite una aplicación fácil y rápida.</li>
+                        <li>Aroma cítrico.</li>
+                        <li>No interfiere con las funciones propias de la piel y no obstruye la piel.</li>
+                        <li>No deja manchas en la ropa ni en la piel.</li>
+                        <li>No contiene sales de aluminio ni bicarbonato ni alcohol.</li>
+                        <li>Cosmética 100% natural certificada.</li>
+                    </ul>
+                </article>
+                <article class="descripcionDeProductoDetalle">
+                    <h2>Nota del fabricante</h2>
+                    <p>Información del fabricante: lorem lorem</p>
+                </article>
+                <article class="descripcionDeProductoDetalle">
+                    <h2>Ingredientes</h2>
+                    <ul>
+                        <li>Almidón de maíz</li>
+                        <li>Aceite de girasol</li>
+                        <li>Aroma cítrico.</li>
+                        <li>Manteca de karité</li>
+                        <li>Fosfato de dialmidón</li>
+                    </ul>
+                </article>
+                <article class="descripcionDeProductoDetalle">
+                    <h2>Consejos de uso</h2>
+                    <p>Desliza la parte inferior con el dedo hacia arriba, hasta 1 cm aprox. y aplícalo directamente en la áxila. Usa la tapa para que el desodorante baje de nuevo.</p>
+                </article>
+                
+
             </div>
-            <article class="descripcionDeProductoDetalle">
-                <h2>Información del Producto</h2>
-                <p>Desodorante con una eficacia 24 horas en formato sólido, de fácil aplicación, suave y con un aroma aromático y un perfume fresco. Deja la piel suave y protegida frente a los malos olores. Sin sales de aluminio y sin alcohol. No mancha ni deja residuos en la ropa. Respeta las funciones naturales de la piel.</p>
-                <ul>
-                    <li>Desodorante sólido eficaz durante 24 horas.</li>
-                    <li>Su formato stick permite una aplicación fácil y rápida.</li>
-                    <li>Aroma cítrico.</li>
-                    <li>No interfiere con las funciones propias de la piel y no obstruye la piel.</li>
-                    <li>No deja manchas en la ropa ni en la piel.</li>
-                    <li>No contiene sales de aluminio ni bicarbonato ni alcohol.</li>
-                    <li>Cosmética 100% natural certificada.</li>
-                </ul>
-            </article>
+           
+            
             
         </section>
     </main>

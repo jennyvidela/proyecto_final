@@ -10,6 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="icon" type="image/svg" href="img/aloe.svg">
     <script defer src="js/funciones.js"></script>
+    <script defer src="js/funciones_formulario.js"></script>
 </head>
 <body>
     <header>
@@ -38,7 +39,7 @@
                </article>
                <article></article>
                 <article>
-                        <form action="" >
+                        <form action="#" >
                             <div class="formAlineacion">
                                 <div>
                                     <label for="fname">Nombre</label>
@@ -46,7 +47,7 @@
                                 </div>
                                 <div>
                                     <label for="fname">Email</label>
-                                    <input type="text" name="usuario" placeholder="hola@tumail.com">
+                                    <input type="email" name="email" placeholder="hola@tumail.com" required>
                                 </div>
                             </div>
                             <label for="fname">Asunto</label>
@@ -57,7 +58,8 @@
                                 <label for="checkboxContenido"><input type="checkbox"  id="checkboxContenido" value="1" name="unico" >opcion 1</label>
                             </div>
                             
-                            <button>Enviar →</button>
+                            <button type="submit">Enviar →</button>
+                            <p class="mensajeEnviado">¡Mensaje enviado correctamente!</p>
                         </form>
                 </article>
                 <article class="contacto">

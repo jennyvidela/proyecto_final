@@ -42,7 +42,8 @@ form{
 }
 
 input[type="text"],
-input[type="password"]{
+input[type="password"],
+input[type="email"]{
     border: 1px solid #D1D5DB;
     text-align: center;
     font-size: 1em;
@@ -52,6 +53,13 @@ input[type="password"]{
 }
 input:focus-visible{
     outline: 2px solid rgba(190, 190, 190, 0.7);
+}
+input[type="email"]:invalid:not(:placeholder-shown) {
+    border: 1px solid #d9534f;
+}
+
+input[type="email"]:valid {
+    border: 1px solid #708f4e;
 }
 
 form label{
@@ -90,6 +98,18 @@ button{
     justify-content: space-between;
     gap: 35px;
 }
+
+.mensajeEnviado {
+    display: none;
+    color: #708f4e;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.mensajeEnviado.mostrarMensaje {
+    display: block;
+}
+
 
 
 
@@ -203,6 +223,7 @@ button{
 .preguntasFrecuentesContenido h3{
     font-size: 1em;
     margin-top: 5px;
+    text-align: center;
 }
 
 
