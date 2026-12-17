@@ -97,7 +97,7 @@ Simulé el envío del formulario de contacto:
 También agregue validaciones al formulario.  Si el usuario completa incorrectamente el email, se muestra un mensaje en el campo correspondiente, asi mismo, marque todos los campos requeridos como tal.
 
 
-## PET 5 
+## TRABAJO FINAL
 
 
 Mejoré el SEO y los encabezados; además, agregué el carro de compra, donde se pueden añadir y eliminar productos con su descripción. El carrito también suma los diferentes ítems.
