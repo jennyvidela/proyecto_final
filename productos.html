@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,6 +12,7 @@
     <link rel="icon" type="image/svg" href="img/aloe.svg">
     <script defer src="js/funciones.js"></script>
     <script defer src="js/funciones_modal.js"></script>
+    <script defer src="js/funciones_carrito.js"></script>
 </head>
 <body>
     <header>
@@ -30,16 +31,32 @@
                 <li><a href="contacto.html">CONTACTO</a></li>
             </ul>
         </nav>
+        <!-- carrito de compras -->
+        <div class="carrito">
+            <button type="button" class="iconoCarrito"
+                    aria-label="Ver carrito de compra">
+                <span>🛒</span>
+                <span id="contadorCarrito" aria-live="polite">0</span>
+            </button>
+        
+            <section class="detalleCarrito">
+                <h2>Mi carrito</h2>
+                <p class="carritoVacio">Tu carrito está vacío</p>
+                <ul class="listaCarrito"></ul>
+                <button type="button" class="vaciarCarrito">Vaciar carrito</button>
+            </section>
+        </div>
+
     </header>
 
     <main>
         <section class="informacionPrincipal">
             <div class="informacionContenido">
-                <h3>Encuentra tus imprescindibles para el cuidado del cabello </h3>
+                <h2>Encuentra tus imprescindibles para el cuidado del cabello </h2>
                 <p>Haz que tu melena brille con luz propia con nuestros productos para el pelo 100% naturales. Formulados con ingredientes activos que cuidan la fibra capilar desde el interior para que presumas de una melena saludable, suave y brillante.</p>
             </div>
             <div>
-                <img src="img/04.jpg" alt="">
+                <img src="img/04.jpg" alt="Productos de cosmética natural con flores, plantas y utensilios de elaboración sobre fondo amarillo">
             </div>
         </section>
         <section class="productosGridIconos">
@@ -49,7 +66,7 @@
                     <div class="icono">
                         <img src="img/leaf.svg" alt="">
                     </div class="productImg">
-                    <img src="img/14.jpg" alt="">
+                    <img src="img/14.jpg" alt="Productos de cuidado facial en distintos envases sobre una superficie de arena">
                     <div>
                         <h3>Crema iluminadora D-Glow</h3>
                         <p>Lorem ipsum dolor sit nesciunt iste veniam tempore ipsa consectetur at?</p>
@@ -65,12 +82,22 @@
                         </div>
                     </div>
                     <button class="buttonUno botonModal">Ver más →</button>
+                    <div class="cantidadProducto">
+                        <button class="restar">−</button>
+                        <span class="cantidad">1</span>
+                        <button class="sumar">+</button>
+                    </div>
+                    
+                    <button class="agregarCarrito" data-producto="Crema D-Glow">
+                        Añadir al carrito
+                    </button>
                 </article>
+
                 <article class="productCardIconos">
                     <div class="iconoDos">
                         <img src="img/flask.svg" alt="">
                     </div class="productImg">
-                    <img src="img/17.jpg" alt="">
+                    <img src="img/17.jpg" alt="Contorno de ojos Elixir en tubo blanco junto a ramas verdes">
                     <div>
                         <h3>Contorno Elixir</h3>
                         <p>Lorem ipsum dolor sit nesciunt iste veniam tempore ipsa consectetur at?</p>
@@ -86,12 +113,22 @@
                         </div>
                     </div>
                     <button class="buttonDos botonModal">Ver más →</button>
+                    <div class="cantidadProducto">
+                        <button class="restar">−</button>
+                        <span class="cantidad">1</span>
+                        <button class="sumar">+</button>
+                    </div>
+                    
+                    <button class="agregarCarrito" data-producto="Contorno Elixir">
+                        Añadir al carrito
+                    </button>
                 </article>
+
                 <article class="productCardIconos">
                     <div class="iconoTres">
                         <img src="img/daisy.svg" alt="">
                     </div class="productImg">
-                    <img src="img/15.jpg" alt="">
+                    <img src="img/15.jpg" alt="Sérum capilar Strength en frasco de cristal junto a flores lilas">
                     <div>
                         <h3>Sérum capilar Strength </h3>
                         <p>Lorem ipsum dolor sit nesciunt iste veniam tempore ipsa consectetur at?</p>
@@ -107,12 +144,22 @@
                         </div>
                     </div>
                     <button class="buttonTres botonModal">Ver más →</button>
+                    <div class="cantidadProducto">
+                        <button class="restar">−</button>
+                        <span class="cantidad">1</span>
+                        <button class="sumar">+</button>
+                    </div>
+                    
+                    <button class="agregarCarrito" data-producto="Sérum Strength">
+                        Añadir al carrito
+                    </button>
                 </article>
+
                 <article class="productCardIconos">
                     <div class="icono">
                         <img src="img/leaf.svg" alt="">
                     </div class="productImg">
-                    <img src="img/16.jpg" alt="">
+                    <img src="img/16.jpg" alt="Envase blanco de cosmética natural sobre una bandeja con hojas verdes">
                     <div>
                         <h3>Sérum de pestañas Growth.</h3>
                         <p>Lorem ipsum dolor sit nesciunt iste veniam tempore ipsa consectetur at?</p>
@@ -128,6 +175,15 @@
                         </div>
                     </div>
                     <button class="buttonUno botonModal">Ver más →</button>
+                    <div class="cantidadProducto">
+                        <button class="restar">−</button>
+                        <span class="cantidad">1</span>
+                        <button class="sumar">+</button>
+                    </div>
+                    
+                    <button class="agregarCarrito" data-producto="Sérum Growth">
+                        Añadir al carrito
+                    </button>
                 </article>
             </div>
         </section>
@@ -165,15 +221,13 @@
 
 
     <footer>
-        <h1>Cósmetica Natural</h1>
+        <p class="nombreMarca">Cosmética Natural</p>
         <nav>
             <ul class="menu">
-                <ul class="menu">
-                    <li><a href="index.html">INICIO</a></li>
-                    <li><a href="productos.html">PRODUCTOS</a></li>
-                    <li><a href="filosofia.html">FILOSOFÍA</a></li>
-                    <li><a href="contacto.html">CONTACTO</a></li>
-                </ul>
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="productos.html">PRODUCTOS</a></li>
+                <li><a href="filosofia.html">FILOSOFÍA</a></li>
+                <li><a href="contacto.html">CONTACTO</a></li>
             </ul>
         </nav>
     </footer>

@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contacto</title>
+    <title>Contacto – Cosmética Natural</title>
+    
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/style_contacto.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,6 +30,21 @@
                 <li><a href="contacto.html" class="activo">CONTACTO</a></li>
             </ul>
         </nav>
+         <!-- carrito de compras -->
+         <div class="carrito">
+            <button type="button" class="iconoCarrito"
+                    aria-label="Ver carrito de compra">
+                <span>🛒</span>
+                <span id="contadorCarrito" aria-live="polite">0</span>
+            </button>
+        
+            <section class="detalleCarrito">
+                <h2>Mi carrito</h2>
+                <p class="carritoVacio">Tu carrito está vacío</p>
+                <ul class="listaCarrito"></ul>
+                <button type="button" class="vaciarCarrito">Vaciar carrito</button>
+            </section>
+        </div>
     </header>
     <main>
         <section>
@@ -37,13 +53,13 @@
                     <h2>Contacta con nosotros</h2>
                     <p>Contáctame si necesitas resolver alguna duda o tienes problemas con un pedido.</p><p> Puedes consultar nuestra sección de Preguntas frecuentes, utilizar nuestro Formulario de contacto</p>
                </article>
-               <article></article>
+               <div></div>
                 <article>
                         <form action="#" >
                             <div class="formAlineacion">
                                 <div>
-                                    <label for="fname">Nombre</label>
-                                    <input type="text" name="usuario" placeholder="nombre de usuario">
+                                    <label for="nombre">Nombre</label>
+                                    <input type="text" id="nombre" name="nombre" placeholder="Nombre de usuario" required>
                                 </div>
                                 <div>
                                     <label for="fname">Email</label>
@@ -134,7 +150,7 @@
         </section>
     </main>
     <footer>
-        <h1>Cósmetica Natural</h1>
+        <p class="nombreMarca">Cosmética Natural</p>
         <nav>
             <ul class="menu">
                 <li><a href="index.html">INICIO</a></li>

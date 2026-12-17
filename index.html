@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inicio</title>
+    <meta name="description" content="Descubre nuestros productos de cosmética natural para el cuidado de la piel y el cabello.">
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,18 +30,33 @@
                 <li><a href="contacto.html">CONTACTO</a></li>
             </ul>
         </nav>
+         <!-- carrito de compras -->
+         <div class="carrito">
+            <button type="button" class="iconoCarrito"
+                    aria-label="Ver carrito de compra">
+                <span>🛒</span>
+                <span id="contadorCarrito" aria-live="polite">0</span>
+            </button>
+        
+            <section class="detalleCarrito">
+                <h2>Mi carrito</h2>
+                <p class="carritoVacio">Tu carrito está vacío</p>
+                <ul class="listaCarrito"></ul>
+                <button type="button" class="vaciarCarrito">Vaciar carrito</button>
+            </section>
+        </div>
     </header>
     <main>
         <section class="slider">
             <div class="sliderContenedor">
                 <div class="sliderImagen imagenVisible">
-                    <img src="img/20.jpg" alt="">
+                    <img src="img/20.jpg" alt="Productos de cosmética natural con limones y hojas verdes sobre fondo rosa">
                 </div>
                 <div class="sliderImagen">
-                    <img src="img/13.jpg" alt="">
+                    <img src="img/13.jpg" alt="Productos cosméticos e ingredientes botánicos sobre fondo amarillo">
                 </div>
                 <div class="sliderImagen">
-                    <img src="img/22.jpg" alt="">
+                    <img src="img/22.jpg" alt="Tarro de crema cosmética entre hojas verdes">
                 </div>
             </div>
             
@@ -57,7 +73,7 @@
             <h2>PRODUCTOS PRINCIPALES + VENDIDOS</h2>
             <div class="productosPrincipalesGrid">
                 <article class="productCard">
-                    <img src="img/11.jpg" alt="">
+                    <img src="img/11.jpg" alt="Sérum capilar Strength en frasco con gotero rodeado de pétalos rosas">
                     <div>
                         <span>100 ML</span>
                         <h3>Strength - Sérum Fortalecedor del Cabello</h3>
@@ -65,7 +81,7 @@
                     </div>
                 </article>
                 <article class="productCard">
-                    <img src="img/06.jpg" alt="">
+                    <img src="img/06.jpg" alt="Sérum de pestañas Growth en frasco transparente sobre una hoja verde">
                     <div>
                         <span>5 ML</span>
                         <h3>Growth - Sérum Crece Pestañas</h3>
@@ -73,7 +89,7 @@
                     </div>
                 </article>
                 <article class="productCard">
-                    <img src="img/01.jpg" alt="">
+                    <img src="img/01.jpg" alt="Frasco de sérum facial junto a flores naturales">
                     <div>
                         <span>100 ML</span>
                         <h3>Pack 3 Sérums Faciales</h3>
@@ -89,7 +105,7 @@
             <h2>PRODUCTOS RUTINA DE TEMPORADA </h2>
             <div class="productosPrincipalesGrid">
                 <article class="productCard">
-                    <img src="img/07.jpg" alt="">
+                    <img src="img/07.jpg" alt="Aceite esencial de romero en frasco de cristal con gotero">
                     <div>
                         <span>15 ML</span>
                         <h3>Aceite Esencial de Romero 100%</h3>
@@ -97,7 +113,7 @@
                     </div>
                 </article>
                 <article class="productCard">
-                    <img src="img/08.jpg" alt="">
+                    <img src="img/08.jpg" alt="Envases de cosmética natural junto a medio pomelo">
                     <div>
                         <span>15 ML</span>
                         <h3>Aceite Esencial de Limón 100%</h3>
@@ -105,7 +121,7 @@
                     </div>
                 </article>
                 <article class="productCard">
-                    <img src="img/12.jpg" alt="">
+                    <img src="img/12.jpg" alt="Aceite esencial de menta en frasco oscuro sostenido junto a una hoja verde">
                     <div>
                         <span>15 ML</span>
                         <h3>Aceite Esencial de Menta 100%</h3>
@@ -116,13 +132,13 @@
         </section>
     </main> 
     <footer>
-        <h1>Cósmetica Natural</h1>
+        <p class="nombreMarca">Cosmética Natural</p>
         <nav>
             <ul class="menu">
-                <li><a href="">INICIO</a></li>
-                <li><a href="">PRODUCTOS</a></li>
-                <li><a href="">FILOSOFÍA</a></li>
-                <li><a href="">CONTACTO</a></li>
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="productos.html">PRODUCTOS</a></li>
+                <li><a href="filosofia.html">FILOSOFÍA</a></li>
+                <li><a href="contacto.html">CONTACTO</a></li>
             </ul>
         </nav>
     </footer>

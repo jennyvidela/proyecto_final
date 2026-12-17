@@ -13,12 +13,16 @@ header{
     background-color: white;
     padding: 20px;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: flex-start;
+    gap: 30px;
 }
 header a{
     text-decoration: none;
     color: #000;
+}
+header nav {
+    margin-left: auto;
 }
 
 
@@ -123,10 +127,6 @@ header .cerrar,.abrir{
 }
 
 
-
-
-
-
 .botonExplorar {
     display: inline-block;
     background-color: #6C8E4E;
@@ -223,6 +223,117 @@ header .cerrar,.abrir{
     color: #6B7280;
 }
 
+
+/* carrito de compra */
+
+.carrito {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.iconoCarrito {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.detalleCarrito {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 350px;
+    max-width: 90vw;
+    max-height: 70dvh;
+    overflow-y: auto;
+    box-sizing: border-box;
+    display: grid;
+    gap: 20px;
+    padding: 20px;
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px #00000020;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+}
+.cantidadProducto button {
+    width: 25px;
+    height: 25px;
+    background-color: transparent;
+    border: 1px solid #000;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.agregarCarrito {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 12px;
+    cursor: pointer;
+}
+
+.carrito:hover .detalleCarrito,
+.carrito:focus-within .detalleCarrito {
+    opacity: 1;
+    visibility: visible;
+}
+
+.listaCarrito {
+    display: grid;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+.listaCarrito li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+.listaCarrito button,
+.vaciarCarrito {
+    padding: 10px 15px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.eliminarProducto:hover,
+.vaciarCarrito:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.carritoVacio {
+    color: #666;
+}
+
+.carritoVacio[hidden] {
+    display: none;
+}
+
+
+
+
+
+
+
+
 /* Código footer */
 
 footer{
@@ -232,6 +343,11 @@ footer{
     justify-content: space-between;
     align-items: center;
     font-size: 0.7em;
+}
+
+.nombreMarca{
+    font-size: 2em;
+    font-weight: 700;
 }
 
 
@@ -260,6 +376,13 @@ footer{
 
 }
 @media screen and (max-width:800px){
+    header {
+        display: grid;
+        grid-template-columns: 1fr auto auto;
+        align-items: center;
+        gap: 20px;
+    }
+
     header nav{
         position: fixed;
         top: -100dvh;
@@ -313,6 +436,11 @@ footer{
         margin-bottom: 5px;
     }
 
+    .carrito {
+        justify-self: end;
+    }
+
+
 }
 
 @media only screen and (max-width: 768px) {
@@ -332,6 +460,15 @@ footer{
     header h1{
         font-size:1.5em ;
     }
+    /* .carrito {
+        position: relative;
+        z-index: 1;
+    } */
+
+    header nav {
+        position: fixed;
+        z-index: 100;
+    }
 
 }
 
@@ -349,7 +486,7 @@ footer{
     .productosPrincipalesGrid{
         grid-template-columns: auto;
     }
-    footer h1{
+    .nombreMarca{
         font-size: 1em;
     }
     footer nav ul{
@@ -367,3 +504,16 @@ footer{
     }
 }
 
+@media (max-width: 425px) {
+
+    .detalleCarrito {
+        position: fixed;
+        top: 80px;
+        right: 10px;
+        left: 10px;
+        width: auto;
+        max-width: none;
+        padding: 15px;
+    }
+
+}

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -31,15 +31,30 @@
                 <li><a href="contacto.html">CONTACTO</a></li>
             </ul>
         </nav>
+         <!-- carrito de compras -->
+         <div class="carrito">
+            <button type="button" class="iconoCarrito"
+                    aria-label="Ver carrito de compra">
+                <span>🛒</span>
+                <span id="contadorCarrito" aria-live="polite">0</span>
+            </button>
+        
+            <section class="detalleCarrito">
+                <h2>Mi carrito</h2>
+                <p class="carritoVacio">Tu carrito está vacío</p>
+                <ul class="listaCarrito"></ul>
+                <button type="button" class="vaciarCarrito">Vaciar carrito</button>
+            </section>
+        </div>
     </header>
 
     <main>
         <section class="informacionPrincipal">
             <div>
-                <img src="img/18.jpg" alt="">
+                <img src="img/18.jpg" alt="Preparación artesanal de ingredientes naturales con flores, hierbas y un mortero">
             </div>
             <div class="informacionContenido">
-                <h3>Descubre Más Sobre Nuestra Filosofía Natural</h3>
+                <h2>Descubre Más Sobre Nuestra Filosofía Natural</h2>
                 <p>Para nosotros, la <span>cosmética natural</span> ha sido uno de los principales objetivos desde nuestros inicios, utilizando fórmulas dirigidas a la obtención del máximo bienestar de la piel y respeto por el medio ambiente. Este compromiso nos ha llevado a apostar por una <span>filosofía más natural,</span> desarrollando productos con un mayor número de principios activos y más concentrados. </p>
                 <p>Nuestra línea de cosmecéuticos, se caracteriza por incorporar vitaminas, extractos botánicos, filtros solares, antioxidantes, despigmentantes o factores de crecimiento, capaces de influir en las
                 funciones biológicas de la dermis. Se trata de una acción cosmética más activa, que proporciona <span>soluciones eficaces</span> a las diferentes necesidades de la piel.</p>
@@ -47,7 +62,7 @@
         </section>
         <section class="informacionSecundaria">
             <div class="informacionContenido">
-                <h3>¿Cómo lo hemos hecho?</h3>
+                <h2>¿Cómo lo hemos hecho?</h2>
                 <p>Con el objetivo de potenciar nuestro concepto natural y mejorar la calidad de nuestros productos, hemos seleccionado minuciosamente las materias primas de mayor calidad: sin parabenos, aceites minerales, siliconas, PEG’s ni ftalatos, y siempre utilizando perfumes sin alérgenos. </p>
                 <details>
                     <summary>
@@ -87,7 +102,7 @@
                 </details>
             </div>
             <div>
-                <img src="img/19.jpg" alt="">
+                <img src="img/19.jpg" alt="Frascos de cosmética natural sobre madera rodeados de plantas secas">
             </div>
         </section>
 
@@ -97,7 +112,7 @@
 
     
     <footer>
-        <h1>Cósmetica Natural</h1>
+        <p class="nombreMarca">Cosmética Natural</p>
         <nav>
             <ul class="menu">
                 <li><a href="index.html">INICIO</a></li>

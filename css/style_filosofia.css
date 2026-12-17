@@ -13,7 +13,7 @@
     border-radius: 5%;
 }
 
-.informacionPrincipal h3, .informacionSecundaria h3{
+.informacionPrincipal h2, .informacionSecundaria h2{
     font-size: 2em;
     margin: 20px 0;
 }
@@ -160,6 +160,8 @@ summary::before {
     margin-right: 6px;
 }
 
+
+
 /* estilos modal */
 
 .modal{
@@ -296,7 +298,7 @@ details p{
     .informacionContenido {
         padding: 0 30px;
     }
-    .informacionPrincipal h3, .informacionSecundaria h3{
+    .informacionPrincipal h2, .informacionSecundaria h2{
         margin: 0 0 20px 0;
     }
 }
@@ -311,10 +313,10 @@ details p{
     .informacionPrincipal{
         padding: 30px 30px 0 30px;
     }
-    .informacionPrincipal h3{
+    .informacionPrincipal h2{
         margin: 0 0 20px 0;
     }
-    .informacionPrincipal h3, .informacionSecundaria h3{
+    .informacionPrincipal h2, .informacionSecundaria h2{
         font-size: 1.5em;
     }
     .informacionPrincipal p, .informacionSecundaria p{
@@ -372,3 +374,4 @@ details p{
         width: 100%;
     }
 }
+
