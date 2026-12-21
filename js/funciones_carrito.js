@@ -4,6 +4,7 @@ const listaCarrito = document.querySelector(".listaCarrito");
 const vaciarCarrito = document.querySelector(".vaciarCarrito");
 const carritoVacio = document.querySelector(".carritoVacio");
 
+
 let carrito = [];
 
 
@@ -15,8 +16,11 @@ productos.forEach(producto => {
     const restar = producto.querySelector(".restar");
     const cantidad = producto.querySelector(".cantidad");
     const agregar = producto.querySelector(".agregarCarrito");
+    const mensaje = producto.querySelector(".mensajeCarrito");
 
     let unidades = 1;
+    let temporizador;
+
 
     sumar.addEventListener("click", () => {
         unidades++;
@@ -30,11 +34,13 @@ productos.forEach(producto => {
         }
     });
 
+
+    // Añadir producto al carrito
+
     agregar.addEventListener("click", () => {
 
         const nombre = agregar.dataset.producto;
 
-        // Buscar si el producto ya está en el carrito
         const productoExistente = carrito.find(item => {
             return item.nombre === nombre;
         });
@@ -52,11 +58,26 @@ productos.forEach(producto => {
 
         }
 
-        // Reiniciar 
+        // Reiniciar cantidad
+
         unidades = 1;
         cantidad.innerText = unidades;
 
         actualizarCarrito();
+
+
+        // Mostrar mensaje de confirmación
+
+        mensaje.innerText = "¡Producto agregado correctamente!";
+
+        clearTimeout(temporizador);
+
+
+        // Eliminar mensaje después de 3 segundos
+
+        temporizador = setTimeout(() => {
+            mensaje.innerText = "";
+        }, 3000);
 
     });
 
